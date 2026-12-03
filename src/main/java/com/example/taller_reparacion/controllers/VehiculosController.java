@@ -62,7 +62,7 @@ public class VehiculosController {
 
                     vehiculo.setModelo(vehiculoNuevo.getModelo());
 
-                    vehiculo.setMatricula(vehiculoNuevo.getMatricula());
+                    vehiculo.setFechaMatriculacion(vehiculoNuevo.getFechaMatriculacion());
 
                     return ResponseEntity.ok(vehiculoRepository.save(vehiculo));
 
